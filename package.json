@@ -1,0 +1,14 @@
+{
+  "name": "thuses-archive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "mirror": "python3 scripts/mirror.py",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "katex": "^0.19.1",
+    "wrangler": "^4.171.0"
+  }
+}
